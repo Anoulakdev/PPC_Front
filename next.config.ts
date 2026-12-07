@@ -14,6 +14,8 @@ const nextConfig = {
   experimental: {
     webpackBuildWorker: true, // สำคัญมาก: บังคับให้ Webpack คืน RAM ทันทีที่ทำงานเสร็จ
     webpackMemoryOptimizations: true,
+    serverSourceMaps: false,
+    enablePrerenderSourceMaps: false,
     cpus: 1,
     optimizePackageImports: [
       "@heroicons/react",
